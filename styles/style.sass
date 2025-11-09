@@ -1,44 +1,10 @@
-:root
-    --body-background-color: rgb(25, 25, 25)
-    --main-background-color: rgb(35, 35, 35)
-    --color: #ffffff
+@use 'abstracts/variables' as var
+@use 'abstracts/mixins' as mix
 
+@use 'base'
 
-body
-    color: var(--color)
-    font-family: Roboto
+@use 'components'
 
-    background-color: var(--body-background-color)
+@use 'layout'
 
-    min-height: 100vh
-    min-width: none
-
-    overflow-x: none
-    overflow-y: none
-
-    padding: 1rem
-
-
-@mixin shade-and-border
-    border: 1px solid rgba(255, 255, 255, 0.25)
-    border-radius: 1rem
-    box-shadow: 4px 4px 8px rgba(255, 255, 255, 0.3)
-
-
-main
-    background-color: var(--main-background-color)
-    
-    border: 1px solid rgba(255, 255, 255, 0.25)
-    border-radius: 1rem
-    box-shadow: 4px 4px 8px rgba(255, 255, 255, 0.3)
-    
-    backdrop-filter: blur(2px)
-    
-    @include shade-and-border
-
-    padding: 1rem
-
-
-
-.center
-    text-align: center
+@use 'utils'
