@@ -1,18 +1,36 @@
-/* Error: Undefined mixin.
- *    ,
- * 10 |     @include shade-and-border
- *    |     ^^^^^^^^^^^^^^^^^^^^^^^^^
- *    '
- *   styles\_layout.sass 10:5  @use
- *   styles\style.sass 8:1     root stylesheet */
-
-body::before {
-  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
-      "Droid Sans Mono", monospace, monospace;
-  white-space: pre;
-  display: block;
-  padding: 1em;
-  margin-bottom: 1em;
-  border-bottom: 2px solid black;
-  content: "Error: Undefined mixin.\a    \2577 \a 10 \2502      @include shade-and-border\d\a    \2502      ^^^^^^^^^^^^^^^^^^^^^^^^^\a    \2575 \a   styles\\_layout.sass 10:5  @use\a   styles\\style.sass 8:1     root stylesheet";
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  background-color: rgb(25, 25, 25);
+  min-height: 100vh;
+  min-width: none;
+  overflow-x: none;
+  overflow-y: none;
+  padding: 1rem;
 }
+
+button {
+  border-radius: 1rem;
+  border: 1px solid black;
+  color: #ffffff;
+  background-color: rgb(0, 10, 80);
+}
+
+main {
+  background-color: rgb(35, 35, 35);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 1rem;
+  box-shadow: 4px 4px 8px rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 1rem;
+  box-shadow: 4px 4px 8px rgba(255, 255, 255, 0.3);
+  background-filter: blur(2px);
+  padding: 1rem;
+}
+
+.center {
+  text-align: center;
+}
+
+/*# sourceMappingURL=style.css.map */
